@@ -1,0 +1,10 @@
+################################
+#########       Package
+################################
+[package]
+name = "telnet_parser"
+version = "0.1.0"
+edition = "2024"
+
+[lints.rustc]
+missing_docs = "warn"
